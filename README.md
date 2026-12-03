@@ -5,6 +5,10 @@ Open to internships and junior roles, remote or in the São Paulo state region.
 
 <br>
 
+<img src="assets/panel-skills.svg" alt="Skills. Machine learning: LightGBM, PyTorch, probability calibration, experiment design. AI systems: LangGraph, LangChain, hybrid RAG, multi-agent systems, LLM APIs. Backend: Python, SQL, PostgreSQL with pgvector, Pydantic, REST APIs, C. Cloud: AWS Bedrock, ECS Fargate, S3, IAM, CloudWatch, Secrets Manager, Docker, GitHub Actions." width="100%">
+
+<br>
+
 <a href="https://github.com/lellisz/astro-triage"><img src="assets/astro-triage-v2.svg" alt="Astro-Triage: scientific machine learning for astronomy" width="100%"></a>
 
 **[Repository](https://github.com/lellisz/astro-triage)** · **[Live site](https://astro-triage.vercel.app)**
@@ -41,10 +45,6 @@ triage → retrieve → hypothesize → investigate
 - **Limits:** actions are simulated by default and the budget check is not atomic.
 
 </details>
-
-<br>
-
-<img src="assets/panel-stack.svg" alt="Stack. Machine learning: LightGBM, PyTorch, probability calibration, experiment design. AI systems: LangGraph, LangChain, hybrid RAG, multi-agent systems, LLM APIs. Backend: Python, SQL, PostgreSQL with pgvector, Pydantic, REST APIs, C. Cloud: AWS Bedrock, ECS Fargate, S3, IAM, CloudWatch, Secrets Manager, Docker, GitHub Actions." width="100%">
 
 <br>
 
