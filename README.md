@@ -44,19 +44,26 @@ triage → retrieve → hypothesize → investigate
 
 <br>
 
-<img src="assets/divider-stack.svg" alt="Stack" width="100%">
+<img src="assets/panel-stack.svg" alt="Stack. Machine learning: LightGBM, PyTorch, probability calibration, experiment design. AI systems: LangGraph, LangChain, hybrid RAG, multi-agent systems, LLM APIs. Backend: Python, SQL, PostgreSQL with pgvector, Pydantic, REST APIs, C. Cloud: AWS Bedrock, ECS Fargate, S3, IAM, CloudWatch, Secrets Manager, Docker, GitHub Actions." width="100%">
+
+<br>
+
+<img src="assets/panel-background.svg" alt="Background. B.Sc. Computer Engineering, UNISAGRADO, 2024 to 2028, currently third year. AWS Certified AI Practitioner AIF-C01, October 2026. Anthropic Academy: Claude Code and Claude Platform. CS50: Web and AI. In progress: GCI, Matsuo-Iwasawa Lab, University of Tokyo. Research interests: scientific ML, deep learning for tabular data, computational astrophysics." width="100%">
+
+<details>
+<summary>Plain-text version</summary>
 
 **ML** — LightGBM · PyTorch · probability calibration · experiment design<br>
 **AI** — LangGraph · LangChain · hybrid RAG · multi-agent systems · LLM APIs<br>
 **Backend** — Python · SQL · PostgreSQL (pgvector) · Pydantic · REST APIs · C<br>
 **Cloud** — AWS (Bedrock, ECS Fargate, S3, IAM, CloudWatch, Secrets Manager) · Docker · GitHub Actions
 
-<img src="assets/divider-background.svg" alt="Background" width="100%">
-
 **B.Sc. Computer Engineering**, UNISAGRADO (2024–2028)<br>
 **AWS Certified AI Practitioner (AIF-C01)** · Anthropic Academy (Claude Code, Claude Platform) · CS50 (Web, AI)<br>
 **In progress:** GCI, Matsuo-Iwasawa Lab, University of Tokyo<br>
 **Research interests:** scientific ML · deep learning for tabular data · computational astrophysics
+
+</details>
 
 Also: [local RAG without frameworks](https://github.com/lellisz/rag-local-ollama-chroma), built with Ollama and NumPy.
 
