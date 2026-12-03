@@ -1,11 +1,11 @@
-<img src="assets/header-dark.png" alt="Felipe Lelis. Computer Engineering. Artificial Intelligence and AI Systems. Machine Learning, Astronomy and Astrophysics." width="100%">
+<img src="assets/header-v2.svg" alt="Felipe Lelis. Computer Engineering. Artificial Intelligence and AI Systems. Machine Learning, Astronomy and Astrophysics." width="100%">
 
 Computer Engineering undergraduate at UNISAGRADO, working on **AI systems** and **machine learning for astronomy**.<br>
 Open to internships and junior roles, remote or in the São Paulo state region.
 
 <br>
 
-<a href="https://github.com/lellisz/astro-triage"><img src="assets/astro-triage.svg" alt="Astro-Triage: scientific machine learning for astronomy" width="100%"></a>
+<a href="https://github.com/lellisz/astro-triage"><img src="assets/astro-triage-v2.svg" alt="Astro-Triage: scientific machine learning for astronomy" width="100%"></a>
 
 **[Repository](https://github.com/lellisz/astro-triage)** · **[Live site](https://astro-triage.vercel.app)**
 
@@ -22,7 +22,7 @@ How reliable is star / galaxy / quasar classification on **Gaia DR3**, class by 
 
 <br>
 
-<a href="https://github.com/lellisz/incident-copilot"><img src="assets/incident-copilot.svg" alt="Incident Copilot: agentic incident response" width="100%"></a>
+<a href="https://github.com/lellisz/incident-copilot"><img src="assets/incident-copilot-v2.svg" alt="Incident Copilot: agentic incident response" width="100%"></a>
 
 **[Repository](https://github.com/lellisz/incident-copilot)**
 
@@ -44,14 +44,14 @@ triage → retrieve → hypothesize → investigate
 
 <br>
 
-## Stack
+<img src="assets/divider-stack.svg" alt="Stack" width="100%">
 
 **ML** — LightGBM · PyTorch · probability calibration · experiment design<br>
 **AI** — LangGraph · LangChain · hybrid RAG · multi-agent systems · LLM APIs<br>
 **Backend** — Python · SQL · PostgreSQL (pgvector) · Pydantic · REST APIs · C<br>
 **Cloud** — AWS (Bedrock, ECS Fargate, S3, IAM, CloudWatch, Secrets Manager) · Docker · GitHub Actions
 
-## Background
+<img src="assets/divider-background.svg" alt="Background" width="100%">
 
 **B.Sc. Computer Engineering**, UNISAGRADO (2024–2028)<br>
 **AWS Certified AI Practitioner (AIF-C01)** · Anthropic Academy (Claude Code, Claude Platform) · CS50 (Web, AI)<br>
