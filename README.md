@@ -25,7 +25,8 @@ Calibrated LightGBM, MLP and FT-Transformer, with Gaia DSC as baseline, sky-regi
 LangGraph agent for incident response: retrieves runbooks with hybrid RAG, investigates with read-only AWS tools, drafts a remediation plan and **stops for human approval** before executing anything.
 
 ```text
-triage → retrieve → hypothesize → investigate → propose_remediation → human_approval → execute → postmortem
+triage → retrieve → hypothesize → investigate
+  → propose_remediation → human_approval → execute → postmortem
 ```
 
 - **Cost-aware routing:** local Hermes 3, then Gemini Flash and Pro; Claude Sonnet on Bedrock only for the remediation plan, behind a budget cap.
