@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">INCIDENT COPILOT — Agentic Incident Response</title>
+<desc id="desc">A monochrome dark editorial project header. An isometric orchestration system connects triage, retrieval, investigation, remediation planning and a human approval gate.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".55" stop-color="#0b0b0b"/><stop offset="1" stop-color="#030303"/></linearGradient>
+<linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#777777" stop-opacity=".70"/><stop offset="1" stop-color="#292929" stop-opacity=".82"/></linearGradient>
+<linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#333333"/><stop offset="1" stop-color="#111111"/></linearGradient>
+<linearGradient id="rightFace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#242424"/><stop offset="1" stop-color="#080808"/></linearGradient>
+<linearGradient id="wire" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f2" stop-opacity=".9"/><stop offset="1" stop-color="#777777" stop-opacity=".18"/></linearGradient>
+<radialGradient id="hubGlow"><stop offset="0" stop-color="#ffffff" stop-opacity=".32"/><stop offset=".55" stop-color="#bdbdbd" stop-opacity=".08"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width=".7"/></pattern>
+<filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="shadow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1600" height="500" fill="url(#bg)"/><rect width="1600" height="500" fill="url(#grid)"/>
+<path d="M64 54H1536M64 446H1536" fill="none" stroke="#eeeeee" stroke-opacity=".28"/>
+<path d="M64 54H148M1450 446H1536" fill="none" stroke="#ffffff" stroke-opacity=".88" stroke-width="2"/>
+<path d="M64 54V74M1536 426V446" stroke="#ffffff" stroke-opacity=".45"/>
+<!-- left editorial column -->
+<text x="84" y="108" fill="#a8a8a8" font-family="monospace" font-size="14" letter-spacing="4.2">ENGINEERING / 002</text>
+<text x="80" y="218" fill="#f0f0f0" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="-2.1">INCIDENT COPILOT</text>
+<path d="M84 240H658" stroke="#eeeeee" stroke-opacity=".68"/>
+<text x="84" y="279" fill="#e0e0e0" font-family="monospace" font-size="17" letter-spacing="3.2">AGENTIC INCIDENT RESPONSE</text>
+<text x="84" y="324" fill="#a7a7a7" font-family="Arial, Helvetica, sans-serif" font-size="20">Multi-step investigation, hybrid retrieval,</text>
+<text x="84" y="354" fill="#a7a7a7" font-family="Arial, Helvetica, sans-serif" font-size="20">and human-supervised remediation.</text>
+<path d="M84 390H642" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="84" y="419" fill="#c2c2c2" font-family="monospace" font-size="12" letter-spacing="2.1">LANGGRAPH / HYBRID RAG / HUMAN APPROVAL</text>
+<!-- right isometric system canvas -->
+<g>
+<!-- soft depth shadow -->
+<ellipse cx="1190" cy="385" rx="340" ry="57" fill="#000000" opacity=".8" filter="url(#shadow)"/>
+<!-- perspective grid plane -->
+<path d="M760 315L1168 82L1530 290L1122 474Z" fill="#080808" stroke="#8b8b8b" stroke-opacity=".34"/>
+<g stroke="#888888" stroke-opacity=".16" fill="none" stroke-width="1">
+<path d="M812 345L1218 112M875 382L1281 149M940 419L1346 186M1005 455L1411 222M1068 475L1474 242"/>
+<path d="M869 253L1231 462M954 204L1316 413M1039 155L1401 364M1124 107L1486 316"/>
+</g>
+<!-- path conduits and directional pulses -->
+<g fill="none" stroke="url(#wire)" stroke-width="2.2" stroke-linecap="round">
+<path d="M862 273L1012 188L1162 273L1315 185L1455 266"/>
+<path d="M862 273L1007 356L1162 273L1315 356L1455 266" stroke-opacity=".42" stroke-dasharray="5 9"/>
+<path d="M1012 188L1162 106L1315 185" stroke-opacity=".28"/>
+</g>
+<g fill="#ffffff" opacity=".9">
+<circle cx="862" cy="273" r="3"/><circle cx="1012" cy="188" r="3"/><circle cx="1162" cy="273" r="4"/><circle cx="1315" cy="185" r="3"/><circle cx="1455" cy="266" r="3"/><circle cx="1007" cy="356" r="2.5"/><circle cx="1315" cy="356" r="2.5"/>
+</g>
+<!-- central orchestration hub -->
+<g transform="translate(1162 273)">
+<ellipse cy="77" rx="120" ry="34" fill="url(#hubGlow)"/>
+<path d="M-79 5L0 -40L79 5L0 51Z" fill="#141414" stroke="#d7d7d7" stroke-opacity=".7"/>
+<path d="M-79 5L0 51V111L-79 65Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".58"/>
+<path d="M0 51L79 5V65L0 111Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".48"/>
+<path d="M-54 5L0 -26L54 5L0 36Z" fill="url(#topFace)" stroke="#f4f4f4" stroke-opacity=".8"/>
+<path d="M-30 5L0 -12L30 5L0 22Z" fill="none" stroke="#ffffff" stroke-opacity=".65"/>
+<circle cy="5" r="5" fill="#ffffff" filter="url(#softGlow)"/>
+</g>
+<!-- small cube module: isometric faces -->
+<g transform="translate(862 273)">
+<path d="M-48 -20L0 -48L48 -20L0 8Z" fill="url(#topFace)" stroke="#dcdcdc" stroke-opacity=".75"/>
+<path d="M-48 -20L0 8V55L-48 27Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".55"/>
+<path d="M0 8L48 -20V27L0 55Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".45"/>
+<circle cy="-20" r="6" fill="#ffffff" filter="url(#softGlow)"/>
+</g>
+<g transform="translate(1012 188)">
+<path d="M-43 -18L0 -43L43 -18L0 7Z" fill="url(#topFace)" stroke="#dcdcdc" stroke-opacity=".72"/>
+<path d="M-43 -18L0 7V48L-43 23Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".55"/>
+<path d="M0 7L43 -18V23L0 48Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".45"/>
+<path d="M-19 -18H19M-19 -10H19" stroke="#ffffff" stroke-opacity=".75"/>
+</g>
+<g transform="translate(1315 185)">
+<path d="M-43 -18L0 -43L43 -18L0 7Z" fill="url(#topFace)" stroke="#dcdcdc" stroke-opacity=".72"/>
+<path d="M-43 -18L0 7V48L-43 23Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".55"/>
+<path d="M0 7L43 -18V23L0 48Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".45"/>
+<path d="M-18 -19H18M-18 -10H18M-18 -1H10" stroke="#ffffff" stroke-opacity=".72"/>
+</g>
+<g transform="translate(1007 356)">
+<path d="M-38 -16L0 -38L38 -16L0 6Z" fill="url(#topFace)" stroke="#dcdcdc" stroke-opacity=".65"/>
+<path d="M-38 -16L0 6V42L-38 20Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".5"/>
+<path d="M0 6L38 -16V20L0 42Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".42"/>
+<circle cy="-16" r="5" fill="#ffffff"/>
+</g>
+<g transform="translate(1315 356)">
+<path d="M-38 -16L0 -38L38 -16L0 6Z" fill="url(#topFace)" stroke="#dcdcdc" stroke-opacity=".65"/>
+<path d="M-38 -16L0 6V42L-38 20Z" fill="url(#leftFace)" stroke="#bcbcbc" stroke-opacity=".5"/>
+<path d="M0 6L38 -16V20L0 42Z" fill="url(#rightFace)" stroke="#bcbcbc" stroke-opacity=".42"/>
+<path d="M-13 -18L-3 -7L15 -26" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#d0d0d0" font-family="monospace" font-size="10" letter-spacing="1.3" text-anchor="middle">
+<text x="862" y="354">TRIAGE</text><text x="1012" y="263">RETRIEVAL</text><text x="1315" y="260">INVESTIGATION</text>
+<text x="1007" y="426">ROUTING</text>
+<text x="1162" y="426" fill="#f0f0f0" font-size="10.5" letter-spacing="1.7">ORCHESTRATOR</text>
+<text x="1315" y="426">APPROVAL</text>
+</g>
+<g fill="none" stroke="#c9c9c9" stroke-opacity=".48"><path d="M1455 266h35l20-18M862 273h-32l-20 18"/><path d="M1508 248v-15M797 291v15"/></g>
+<g fill="#e8e8e8"><circle cx="1510" cy="248" r="2.4"/><circle cx="810" cy="291" r="2.4"/></g>
+</g>
+<text x="1518" y="438" fill="#858585" font-family="monospace" font-size="9" text-anchor="end" letter-spacing="2.1">CONTROLLED EXECUTION / 02</text>
+</svg>
