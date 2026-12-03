@@ -1,9 +1,6 @@
 <img src="assets/header-v2.svg" alt="Felipe Lelis. Computer Engineering. Artificial Intelligence and AI Systems. Machine Learning, Astronomy and Astrophysics." width="100%">
 
-I build **AI systems you can verify**: agents that stop for human approval before acting, and **machine learning for astronomy** tested under a pre-registered protocol.
-
-Third-year Computer Engineering at UNISAGRADO · AWS Certified AI Practitioner<br>
-**Open to internships and junior roles**, remote or in the São Paulo state region.
+<img src="assets/panel-about.svg" alt="About. I build AI systems you can verify: agents that stop for human approval before acting, and machine learning for astronomy tested under a pre-registered protocol. Third-year Computer Engineering at UNISAGRADO, AWS Certified AI Practitioner. Open to internships and junior roles, remote or in the São Paulo state region." width="100%">
 
 <br>
 
@@ -54,6 +51,11 @@ triage → retrieve → hypothesize → investigate
 
 <details>
 <summary>Plain-text version</summary>
+
+I build **AI systems you can verify**: agents that stop for human approval before acting, and **machine learning for astronomy** tested under a pre-registered protocol.
+
+Third-year Computer Engineering at UNISAGRADO · AWS Certified AI Practitioner<br>
+**Open to internships and junior roles**, remote or in the São Paulo state region.
 
 **ML** — LightGBM · PyTorch · probability calibration · experiment design<br>
 **AI** — LangGraph · LangChain · hybrid RAG · multi-agent systems · LLM APIs<br>
