@@ -1,0 +1,39 @@
+name: Contribution sky
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/contribution_sky.py
+      - .github/workflows/contribution-sky.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-sky
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Render
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/contribution_sky.py assets/contribution-sky.svg
+
+      - name: Commit when changed
+        run: |
+          git add assets/contribution-sky.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza o céu de contribuições"
+          git push
