@@ -1,7 +1,9 @@
 <img src="assets/header-v2.svg" alt="Felipe Lelis. Computer Engineering. Artificial Intelligence and AI Systems. Machine Learning, Astronomy and Astrophysics." width="100%">
 
-Computer Engineering undergraduate at UNISAGRADO, working on **AI systems** and **machine learning for astronomy**.<br>
-Open to internships and junior roles, remote or in the São Paulo state region.
+I build **AI systems you can verify**: agents that stop for human approval before acting, and **machine learning for astronomy** tested under a pre-registered protocol.
+
+Third-year Computer Engineering at UNISAGRADO · AWS Certified AI Practitioner<br>
+**Open to internships and junior roles**, remote or in the São Paulo state region.
 
 <br>
 
