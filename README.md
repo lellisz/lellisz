@@ -65,6 +65,8 @@ triage → retrieve → hypothesize → investigate
 
 </details>
 
+<img src="assets/contribution-sky.svg" alt="Contribution sky: each star is a day, brighter stars mean more public contributions" width="100%">
+
 Also: [local RAG without frameworks](https://github.com/lellisz/rag-local-ollama-chroma), built with Ollama and NumPy.
 
 ---
